@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F8F9FE"
+    android:padding="20dp"
+    tools:ignore="HardcodedText">
+
+    <!-- Header -->
+    <TextView
+        android:id="@+id/tvHeaderRehearsals"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:text="לוח חזרות"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#1E1A4C"
+        android:layout_marginBottom="20dp" />
+
+    <!-- Rehearsal 1 -->
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        app:cardCornerRadius="16dp"
+        app:cardElevation="2dp"
+        app:cardBackgroundColor="#EDE7F6">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="יום ראשון • 18:00"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#512DA8" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="חזרה עם מיה • אולפן 2 (מפה)"
+                android:textSize="14sp"
+                android:textColor="#424242"
+                android:layout_marginTop="6dp" />
+
+        </LinearLayout>
+
+    </com.google.android.material.card.MaterialCardView>
+
+    <!-- Rehearsal 2 -->
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="24dp"
+        app:cardCornerRadius="16dp"
+        app:cardElevation="2dp"
+        app:cardBackgroundColor="#FCE4EC">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="יום רביעי • 20:00"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#C2185B" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ג'אם רוק עם עידו • תל אביב"
+                android:textSize="14sp"
+                android:textColor="#424242"
+                android:layout_marginTop="6dp" />
+
+        </LinearLayout>
+
+    </com.google.android.material.card.MaterialCardView>
+
+    <!-- Add Rehearsal Button -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnAddRehearsal"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="+ הצע זמן לחזרה"
+        android:textSize="16sp"
+        app:backgroundTint="#673AB7" />
+
+</LinearLayout>
